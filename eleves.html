@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Liste des élèves inscrits au Lycée Technique de Cotonou sur la plateforme EduConnect.">
+    <title>EduConnect - Liste des Élèves</title>
+</head>
+<body>
+
+    <!-- EN-TÊTE DE LA PAGE (identique à index.html) -->
+    <header>
+        <img src="images/logo.png" alt="Logo EduConnect - Lycée Technique de Cotonou" width="100">
+        <h1>EduConnect</h1>
+        <p>Plateforme de Gestion Scolaire - Lycée Technique de Cotonou</p>
+    </header>
+
+    <!-- NAVIGATION PRINCIPALE (identique à index.html) -->
+    <nav>
+        <a href="index.html">Accueil</a> |
+        <a href="eleves.html">Liste des Élèves</a> |
+        <a href="bulletin.html">Bulletin Scolaire</a>
+    </nav>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <!-- Titre principal de la page -->
+        <h1>Liste des Élèves</h1>
+
+        <!-- Section Formulaire de recherche -->
+        <section id="recherche">
+            <h2>Rechercher un élève</h2>
+            <form action="#" method="GET">
+                <!-- Le label est lié à l'input via 'for' et 'id' pour l'accessibilité -->
+                <label for="nom_eleve">Nom de l'élève :</label>
+                <input type="text" id="nom_eleve" name="nom_eleve" placeholder="Ex : Mensah">
+                
+                <!-- Bouton de soumission -->
+                <button type="submit">Rechercher</button>
+            </form>
+        </section>
+
+        <!-- Section Tableau des élèves -->
+        <section id="tableau-eleves">
+            <h2>Élèves inscrits</h2>
+            
+            <!-- Tableau de données (sans CSS, il n'aura pas de bordures) -->
+            <table>
+                <!-- Légende du tableau -->
+                <caption>Liste des élèves pour l'année 2025-2026</caption>
+
+                <!-- En-tête du tableau -->
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Prénom</th>
+                        <th>Classe</th>
+                        <th>Matricule</th>
+                        <th>Moyenne</th>
+                    </tr>
+                </thead>
+
+                <!-- Corps du tableau (les données) -->
+                <tbody>
+                    <tr>
+                        <td>MENSAH</td>
+                        <td>Kofi</td>
+                        <td>Terminale D</td>
+                        <td>LTC2025001</td>
+                        <td>14.50</td>
+                    </tr>
+                    <tr>
+                        <td>PADONOU</td>
+                        <td>Abigaïl</td>
+                        <td>Terminale D</td>
+                        <td>LTC2025002</td>
+                        <td>11.25</td>
+                    </tr>
+                    <tr>
+                        <td>ALLAGBE</td>
+                        <td>Fabrice</td>
+                        <td>Première C</td>
+                        <td>LTC2025003</td>
+                        <td>7.80</td>
+                    </tr>
+                    <tr>
+                        <td>DOSSOU</td>
+                        <td>Mireille</td>
+                        <td>Seconde A</td>
+                        <td>LTC2025004</td>
+                        <td>12.00</td>
+                    </tr>
+                    <tr>
+                        <td>ADJOVI</td>
+                        <td>Yannick</td>
+                        <td>Terminale C</td>
+                        <td>LTC2025005</td>
+                        <td>15.75</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- PIED DE PAGE (identique à index.html) -->
+    <footer>
+        <p>Lycée Technique de Cotonou - Rue des Palmiers, Cotonou</p>
+        <p>Téléphone : <a href="tel:+22901234567">+229 01 23 45 67</a></p>
+        <p>Email : <a href="mailto:contact@educonnect.bj">contact@educonnect.bj</a></p>
+        <p>&copy; 2025 EduConnect — Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
